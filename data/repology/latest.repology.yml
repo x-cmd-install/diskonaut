@@ -1,38 +1,19 @@
-- repo: parabola
-  subrepo: extra
+- repo: homebrew
   srcname: diskonaut
-  binname: diskonaut
   visiblename: diskonaut
   version: 0.11.0
-  origversion: 0.11.0-3
+  origversion: null
   status: newest
-  summary: TUI disk space navigator written in rust
-  licenses:
-    - MIT
-- repo: void_x86_64
-  subrepo: x86_64
+  summary: Terminal visual disk space navigator
+- repo: kiss_community
+  subrepo: community
   srcname: diskonaut
-  binname: diskonaut
   visiblename: diskonaut
   version: 0.11.0
-  origversion: 0.11.0_2
+  origversion: null
   status: newest
-  summary: TUI disk space navigator written in rust
   maintainers:
-    - cinerea0@protonmail.com
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: diskonaut
-  binname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: 0.11.0-3
-  status: newest
-  summary: TUI disk space navigator written in rust
-  licenses:
-    - MIT
+    - xxdlhy@gmail.com
 - repo: alpine_edge
   subrepo: testing
   srcname: diskonaut
@@ -92,23 +73,7 @@
   origversion: null
   status: newest
   summary: Terminal disk space visual navigator
-- repo: fedora_39
-  subrepo: updates
-  srcname: rust-diskonaut
-  binnames:
-    - diskonaut
-    - rust-diskonaut-debuginfo
-    - rust-diskonaut-debugsource
-  visiblename: rust-diskonaut
-  version: 0.11.0
-  origversion: 0.11.0-20.fc39
-  status: newest
-  summary: Terminal disk space visual navigator
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
   srcname: rust-diskonaut
   binnames:
@@ -117,7 +82,7 @@
     - rust-diskonaut-debugsource
   visiblename: rust-diskonaut
   version: 0.11.0
-  origversion: 0.11.0-16.fc39
+  origversion: 0.11.0-17.fc40
   status: newest
   summary: Terminal disk space visual navigator
   licenses:
@@ -134,22 +99,6 @@
   visiblename: rust-diskonaut
   version: 0.11.0
   origversion: 0.11.0-20.fc40
-  status: newest
-  summary: Terminal disk space visual navigator
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: rust-diskonaut
-  binnames:
-    - diskonaut
-    - rust-diskonaut-debuginfo
-    - rust-diskonaut-debugsource
-  visiblename: rust-diskonaut
-  version: 0.11.0
-  origversion: 0.11.0-17.fc40
   status: newest
   summary: Terminal disk space visual navigator
   licenses:
@@ -273,7 +222,7 @@
   binname: diskonaut
   visiblename: sysutils/diskonaut
   version: 0.11.0
-  origversion: 0.11.0_55
+  origversion: 0.11.0_56
   status: newest
   summary: Terminal disk space navigator
   maintainers:
@@ -293,52 +242,6 @@
     - MIT
   categories:
     - sys-fs
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: diskonaut
-  binname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: 0.11.0-3
-  status: newest
-  summary: TUI disk space navigator written in rust
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: diskonaut
-  binname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: 0.11.0-3
-  status: newest
-  summary: TUI disk space navigator written in rust
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: null
-  status: newest
-  summary: Terminal disk space navigator
-  maintainers:
-    - evanjsx@gmail.com
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: null
-  status: newest
-  summary: Terminal disk space navigator
-  maintainers:
-    - evanjsx@gmail.com
-    - figsoda@pm.me
-  licenses:
-    - MIT
 - repo: gentoo_ovl_guru
   srcname: sys-fs/diskonaut
   visiblename: sys-fs/diskonaut
@@ -365,22 +268,6 @@
     - MIT
   categories:
     - sys-fs
-- repo: homebrew
-  srcname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: null
-  status: newest
-  summary: Terminal visual disk space navigator
-- repo: kiss_community
-  subrepo: community
-  srcname: diskonaut
-  visiblename: diskonaut
-  version: 0.11.0
-  origversion: null
-  status: newest
-  maintainers:
-    - xxdlhy@gmail.com
 - repo: liguros_stable
   srcname: sys-fs/diskonaut
   visiblename: sys-fs/diskonaut
@@ -473,6 +360,88 @@
     - MIT
   categories:
     - sysutils
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: diskonaut
+  binname: diskonaut
+  visiblename: diskonaut
+  version: 0.11.0
+  origversion: 0.11.0-3
+  status: newest
+  summary: TUI disk space navigator written in rust
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: diskonaut
+  binname: diskonaut
+  visiblename: diskonaut
+  version: 0.11.0
+  origversion: 0.11.0-3
+  status: newest
+  summary: TUI disk space navigator written in rust
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: diskonaut
+  binname: diskonaut
+  visiblename: diskonaut
+  version: 0.11.0
+  origversion: 0.11.0-3
+  status: newest
+  summary: TUI disk space navigator written in rust
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: diskonaut
+  visiblename: diskonaut
+  version: 0.11.0
+  origversion: null
+  status: newest
+  summary: Terminal disk space navigator
+  maintainers:
+    - evanjsx@gmail.com
+    - figsoda@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: diskonaut
+  visiblename: diskonaut
+  version: 0.11.0
+  origversion: null
+  status: newest
+  summary: Terminal disk space navigator
+  maintainers:
+    - evanjsx@gmail.com
+    - figsoda@pm.me
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: diskonaut-git
+  binname: diskonaut-git
+  visiblename: diskonaut-git
+  version: 0.11.0.r3.g65cd829
+  origversion: 0.11.0.r3.g65cd829-1
+  status: rolling
+  summary: Terminal disk space navigator
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: diskonaut
+  binname: diskonaut
+  visiblename: diskonaut
+  version: 0.11.0
+  origversion: 0.11.0_2
+  status: newest
+  summary: TUI disk space navigator written in rust
+  maintainers:
+    - cinerea0@protonmail.com
+  licenses:
+    - MIT
 - repo: wakemeops
   subrepo: terminal
   binname: diskonaut
